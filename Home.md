@@ -1,1 +1,1 @@
-# Welcome to the I-Rent-You wiki!
+1. **Introduction**
