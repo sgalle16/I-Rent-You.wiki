@@ -1,8 +1,10 @@
-# Sprint 1 
-
 ## 1. Introduction
 
 ### 1.1 Purpose
+
+The development of the IRentYou web application is driven by enhancing the property rental experience. The aim is to address the challenges and inefficiencies present in traditional property rental processes, offering a streamlined and user-centric solution. The primary objective is to provide a platform that facilitates seamless communication, transparency, and efficiency between property lessors and lessees. 
+
+By creating IRentYou, we seek to enhance the overall property rental experience for both parties involved. The purpose extends beyond simply connecting landlords and tenants; it envisions a dynamic ecosystem where users can easily find, assess, and interact with potential rental properties. The software's purpose is to empower users with a tool that simplifies property search, reduces time investment, a record of payments and fosters positive interactions. 
 
 ### 1.2 Scope
 
