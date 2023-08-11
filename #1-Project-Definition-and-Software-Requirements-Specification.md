@@ -1,4 +1,4 @@
-# Sprint 1 - Project Definition and Software Requirements Specification
+# Sprint 1 
 
 ## 1. Introduction
 
