@@ -11,6 +11,3 @@ Welcome to the IRentYou Project Wiki
   - [Sprint 2](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-2)
   - [Sprint 3](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-3)
   - [Sprint 4](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-4)
-  - [Team](https://github.com/sgalle16/I-Rent-You/wiki/Team)
-  - [About](https://github.com/sgalle16/I-Rent-You/wiki/About)
-
