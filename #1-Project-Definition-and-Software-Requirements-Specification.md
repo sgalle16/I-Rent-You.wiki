@@ -34,7 +34,21 @@ By creating IRentYou, we seek to enhance the overall property rental experience 
 
 ### 3.3 Usability requirements
 
+UR01) After a client finishes a contract with a host, the system shall provide the host with the ability to record the experience they had with the client. 
+
+UR02) If a client’s privacy was exposed by a host, the app shall provide the option to report said host to the local authorities. 
+
+UR03) If a client wants to start a different contract, the app should terminate the previous contract and send the corresponding bill. 
+
+UR04) If a client refuses to leave the property, the system should provide the host with the ability to create and send an eviction notice. 
+
+UR05) While a new user browses through the app, the system shall show each host/client available and their rating
+
 ### 3.4 Performance requirements
+
+PR01) During peak usage hours, the system should be able to handle 450.000 users simultaneously 
+
+PR02) After a new user has created a profile, the system shall save all the login data, as well as their rating, in the cloud storage. 
 
 ### 3.5 Logical data requirements
 
