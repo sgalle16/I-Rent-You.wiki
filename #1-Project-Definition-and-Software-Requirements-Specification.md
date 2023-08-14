@@ -50,6 +50,12 @@ PR01) During peak usage hours, the system should be able to handle 450.000 users
 
 PR02) After a new user has created a profile, the system shall save all the login data, as well as their rating, in the cloud storage. 
 
+PR03) During peak usage hours, the system shall prioritize the transactions between the clients and hosts. 
+
+PR04) After every Saturday in the second week of a new month, the system shall clean the data from all transactions of the previous month. 
+
+PR05) If an oversaturation of users occurs, then the system should provide users with the ability to observe all the stored transactions prior to it. 
+
 ### 3.5 Logical data requirements
 
 ### 3.6 Design constraints
