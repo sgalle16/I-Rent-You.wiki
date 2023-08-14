@@ -32,6 +32,20 @@ By creating IRentYou, we seek to enhance the overall property rental experience 
 
 ### 3.2 Functions
 
+FR01) In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
+
+FR02) After a host has created their account, the app shall provide them with the ability to create a new direction pointing to their property.
+
+FR03) If a host ceases to be the owner of a property for any given reason, the app shall allow the removal of the properties they no longer process from their list.
+
+FR04) If a client wishes to make changes in the structure of the property, the app shall provide them with the ability to communicate with the respective host to negotiate any changes.
+
+FR05) After a bill is charged on a property, the system should register, update and classify its details.
+
+FR06) If a mobile app is included, the system shall provide the users with the ability to authenticate themselves on the webpage through the mobile app.
+
+
+
 ### 3.3 Usability requirements
 
 UR01) After a client finishes a contract with a host, the system shall provide the host with the ability to record the experience they had with the client. 
