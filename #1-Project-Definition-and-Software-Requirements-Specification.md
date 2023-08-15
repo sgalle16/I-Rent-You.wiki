@@ -104,6 +104,94 @@ https://www.uv.es/~bellochc/pdf/pwtic1.pdf
 ## 3. Specific requirements
 ### 3.1 External interfaces
 
+####Interface #1: Property’s registry 
+
+ 
+
+a)  Property’s registry 
+
+b) Allows hosts to update new information about properties for sale or rent. 
+
+c) Source of input: Hosts 
+
+d) Valid range: Valid data according to the type of property 
+
+e) Units of measure: Changes according to the property’s characteristics 
+
+f) Timing: Date of entry 
+
+g) Relationship to other inputs/outputs: Links to properties’ database. 
+
+h) Screen formats/organization: Structured entry forms with spaces dedicated to property details 
+
+i) Window formats/organization: Dedicated interface webpage. 
+
+j) Data formats: Option selection, text, integer or decimal numbers. 
+
+k) Command formats: “Save" and “Cancel” Buttons. 
+
+l) Endmessages: Successful registry confirmation, error message in case of incorrect data. 
+
+ 
+
+####Interface #2: Property search 
+
+ 
+
+a)  Property search 
+
+b) Allows clients to search different properties on certain criteria (address, price, etc) 
+
+c) Source of input: Clients 
+
+d) Valid range: Valid search criteria 
+
+e) Units of measure: N/A 
+
+f) Timing: N/A 
+
+g) Relationship to other inputs/outputs: Links to properties’ database and search results. 
+
+h) Screen formats/organization: Search forms with spaces dedicated to results list and criteria 
+
+i) Window formats/organization: Search page with filter options. 
+
+j) Data formats: Option selection, text. 
+
+k) Command formats: “Search" and “Reset” Buttons. 
+
+l) Endmessages: List of properties matching search criteria 
+
+ 
+
+####Interface #3: Property Details 
+
+ 
+
+a)  Property Details 
+
+b) Shows detailed info about the selected property. 
+
+c) Source of input: Properties’ database 
+
+d) Valid range: N/A 
+
+e) Units of measure: N/A 
+
+f) Timing: N/A 
+
+g) Relationship to other inputs/outputs: Links to properties’ database and possible photos and documents. 
+
+h) Screen formats/organization: Webpage with details organized in sections (description characteristics, photos, documents, etc) 
+
+i) Window formats/organization: Dedicated interface webpage with the respective details. 
+
+j) Data formats: Text, images, documents. 
+
+k) Command formats: N/A. 
+
+l) Endmessages: N/A. 
+
 ### 3.2 Functions
 
 FR01) In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
