@@ -104,7 +104,7 @@ https://www.uv.es/~bellochc/pdf/pwtic1.pdf
 ## 3. Specific requirements
 ### 3.1 External interfaces
 
-####Interface #1: Property’s registry 
+Interface #1: Property’s registry 
 
  
 
@@ -134,7 +134,7 @@ l) Endmessages: Successful registry confirmation, error message in case of incor
 
  
 
-####Interface #2: Property search 
+Interface #2: Property search 
 
  
 
@@ -164,7 +164,7 @@ l) Endmessages: List of properties matching search criteria
 
  
 
-####Interface #3: Property Details 
+Interface #3: Property Details 
 
  
 
