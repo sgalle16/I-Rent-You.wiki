@@ -64,13 +64,13 @@ FR15) The system could integrate with service provider's systems to retrieve upd
 
 FR16) The system should integre to data protection regulations and other relevant norms.
 
-FR17) 
+FR17) The system shall be able to allow users to create new accounts by submitting required personal 
 
-FR18)
+FR18) The system shall be capable of listing properties from the database.
 
-FR19)
+FR19) The system should provide the user with the ability to search for specific properties.
 
-FR20)
+FR20) The system shall provide users with the ability to read and view property information stored in the database.
 
 
 
