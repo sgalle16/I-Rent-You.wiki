@@ -39,6 +39,8 @@ Accessibility: Ensure the platform is accessible from anywhere, allowing users t
 
 #### 1.3.3 User characteristics
 
+The platform supplies to a diverse user base: homeowners, tenants, administrators or just an person that wants to rent some property. Users have varying education and rental experience. The user-friendly interface suits different tech levels, even those with basic app skills like uploading photos and searching for info. "IRentYou" prioritizes usability and inclusivity for all.
+
 #### 1.3.4 Limitations
 
 Internet Access: Internet availability and connection quality might be limited in some areas of San Juan del Cesar. This could impact the accessibility of our platform, especially for users in rural areas or with poor connections. 
