@@ -56,15 +56,15 @@ FR11) After creating a profile, the app shall provide the client shall provide t
 
 FR12) During a client's browsing through the different hosts and properties, the app should filter properties according to the needs of the client.
 
-FR13)
+FR13) The system could allow users to input consumption records for services (water, electricity, gas) for each property
 
-FR14)
+FR14) The system could provide the capability to update existing consumption records for services (water, electricity, gas) associated with each property.
 
-FR15)
+FR15) The system could integrate with service provider's systems to retrieve updated consumption data and rates.
 
-FR16)
+FR16) The system should integre to data protection regulations and other relevant norms.
 
-FR17)
+FR17) 
 
 FR18)
 
