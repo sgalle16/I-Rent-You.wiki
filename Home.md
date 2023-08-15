@@ -6,7 +6,6 @@ Welcome to the IRentYou Project Wiki
 
 ***
 
-  - [Sprint 0](https://github.com/sgalle16/I-Rent-You/wiki/%230-Initial-Project-Identification-and-Product-vision) 
   - [Sprint 1](https://github.com/sgalle16/I-Rent-You/wiki/%231-Project-Definition-and-Software-Requirements-Specification)
   - [Sprint 2](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-2)
   - [Sprint 3](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-3)
