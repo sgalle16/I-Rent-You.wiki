@@ -132,6 +132,7 @@ k) Command formats: “Save" and “Cancel” Buttons.
 
 l) Endmessages: Successful registry confirmation, error message in case of incorrect data. 
 
+
  
 
 Interface #2: Property search 
@@ -191,6 +192,8 @@ j) Data formats: Text, images, documents.
 k) Command formats: N/A. 
 
 l) Endmessages: N/A. 
+
+
 
 ### 3.2 Functions
 
