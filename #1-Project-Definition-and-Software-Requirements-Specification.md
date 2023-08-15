@@ -44,6 +44,34 @@ FR05) After a bill is charged on a property, the system should register, update 
 
 FR06) If a mobile app is included, the system shall provide the users with the ability to authenticate themselves on the webpage through the mobile app.
 
+FR07) As soon as a new bill is generated for the clients, the app shall provide the clients with the ability to pay remotely from their devices.
+
+FR08) As soon as the app is launched, all systems of the IRentYou app shall follow the regulations of data protection and encryption.
+
+FR09) After the app is launched on multiple platforms, the system shall maintain functionality and accesibility on different devices and web browsers.
+
+FR10) During a transaction between a client and a host, the app could provide the host with the ability to see if the client brings another inhabitant of the property with them.
+
+FR11) After creating a profile, the app shall provide the client shall provide the client with the ability to specify if they have a party and the quantity of the members.
+
+FR12) During a client's browsing through the different hosts and properties, the app should filter properties according to the needs of the client.
+
+FR13)
+
+FR14)
+
+FR15)
+
+FR16)
+
+FR17)
+
+FR18)
+
+FR19)
+
+FR20)
+
 
 
 ### 3.3 Usability requirements
