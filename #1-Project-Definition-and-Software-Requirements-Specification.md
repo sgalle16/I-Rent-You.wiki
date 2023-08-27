@@ -390,6 +390,7 @@ Restriction: The system must incorporate robust security measures, including dat
 Rationale: This restriction protects users' confidential information and prevents potential security breaches. 
 
 ## 4. Video
+https://www.youtube.com/watch?v=HKtwsdxuyKE&t=1s&ab_channel=AlbertoAndresDiazMejia
 
 
 
