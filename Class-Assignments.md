@@ -14,3 +14,17 @@ We drew upon the guidelines outlined in the research paper titled "Towards a new
 For a detailed requirement template, please refer to the following link: 
 
 [Requirement Template](https://eafit-my.sharepoint.com/:x:/r/personal/aadiazm_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BB9AD35A3-ABEA-414B-A655-15280D4BF08C%7D&file=2.2.%20ST0251-2023-2%20PlantillaRequisitos.xlsx&action=default&mobileredirect=true)
+
+### Major Requirements
+1. If an user wants to access the app from another device, the app shall provide the option to link several devices to 1 account.
+2. In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
+3. After several users have asked the same questions, the app shall implement a FAQ section that provides users with immediate answers.
+4. During peak usage hours, the system shall prioritize the transactions between the clients and hosts as its main functionality.
+5. In case any user requires to use third party apps or software for transactions, the app shall provide integration with several services to assist them.
+6. The system shall provide clients with the ability to observe all financial details dealt within the last month.
+7. The system shall provide hosts with the ability to create, modify and eliminate property details.
+8. The system shall provide users with the ability to make online transactions
+9. The app shall provide clients with the ability to search properties on rent
+10. The system shall integrate data regulations and protection appropiately
+11. In case a set of data is lost from the Database, the system shall use a backup of the latest time it was saved.
+12. In case a host has multiple properties, the app shall provide them with the ability to set them up simultaneously.
