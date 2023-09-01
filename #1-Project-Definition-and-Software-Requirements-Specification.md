@@ -196,62 +196,78 @@ l) Endmessages: N/A.
 
 
 ### 3.2 Functions
+FR01) Technical Support Contact: In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
 
-FR01) In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
+FR02) Property Direction Creation: After a lessor has created their account, the app shall provide them with the ability to create a new direction pointing to their property.
 
-FR02) After a host has created their account, the app shall provide them with the ability to create a new direction pointing to their property.
+FR03) Property deletion: If a host ceases to be the owner of a property for any given reason, the app should allow the removal of the properties they no longer process from their list.
 
-FR03) If a host ceases to be the owner of a property for any given reason, the app shall allow the removal of the properties they no longer process from their list.
+FR04) Remodeling property: If a client wishes to make changes in the structure of the property, the app could provide them with the ability to communicate with the respective host to negotiate any changes.
 
-FR04) If a client wishes to make changes in the structure of the property, the app shall provide them with the ability to communicate with the respective host to negotiate any changes.
+FR05) Bill Management: After a bill is charged on a property, the system shall register, update and classify its details.
 
-FR05) After a bill is charged on a property, the system should register, update and classify its details.
+FR06) Autentication app: If a mobile app is included, the system could provide the users with the ability to authenticate themselves on the webpage through the mobile app.
 
-FR06) If a mobile app is included, the system shall provide the users with the ability to authenticate themselves on the webpage through the mobile app.
+FR07) Online Payment: Remote Bill Payment: As soon as a new bill is generated for the clients, the app shall provide the clients with the ability to pay remotely from their devices.
 
-FR07) As soon as a new bill is generated for the clients, the app shall provide the clients with the ability to pay remotely from their devices.
-
-FR08) As soon as the app is launched, all systems of the IRentYou app shall follow the regulations of data protection and encryption.
+FR08) Encription: As soon as the app is launched, all systems of the IRentYou app should follow the regulations of data protection and encryption.
 
 FR09) After the app is launched on multiple platforms, the system shall maintain functionality and accesibility on different devices and web browsers.
 
-FR10) During a transaction between a client and a host, the app could provide the host with the ability to see if the client brings another inhabitant of the property with them.
+FR10) Members of Resident: During a transaction between a client and a host, the app could provide the host with the ability to see if the client brings another inhabitant of the property with them.
 
-FR11) After creating a profile, the app shall provide the client shall provide the client with the ability to specify if they have a party and the quantity of the members.
+FR11) Event Management: After creating a profile, the app could provide the client with the ability to specify if they’ll have a party, if it’s permited and the quantity of the members.
 
-FR12) During a client's browsing through the different hosts and properties, the app should filter properties according to the needs of the client.
+FR12) Filter and details properties: During a client's browsing through the different hosts and properties, the app should filter properties according to the needs of the client.
 
-FR13) The system could allow users to input consumption records for services (water, electricity, gas) for each property
+FR13) Service Consumption Records: The system shall allow users to input consumption records and bills for services (water, electricity, gas) for each property.
 
-FR14) The system could provide the capability to update existing consumption records for services (water, electricity, gas) associated with each property.
+FR14) Service Consumption Records Update: The system should provide the capability to update existing consumption records for services (water, electricity, gas) associated with each property.
 
-FR15) The system could integrate with service provider's systems to retrieve updated consumption data and rates.
+FR15) System Integration: The system could integrate with service provider's systems to retrieve updated consumption data and rates.
 
-FR16) The system should integre to data protection regulations and other relevant norms.
+FR16) User Terms and Conditions: The admin system shall provide the admin with the capability to supply users with terms and conditions, requiring a user's signature, as determined by the landlord.
 
-FR17) The system shall be able to allow users to create new accounts by submitting required personal 
+FR17) User Creation: The system shall be capable of creating a new user in the database using a form that is accepted by the app
 
-FR18) The system shall be capable of listing properties from the database.
+FR18) Listing Properties: The system shall be capable of listing properties from the database in a view within a time frame of less than 2 seconds
 
-FR19) The system should provide the user with the ability to search for specific properties.
+FR19) Property Search Specific: The system should provide the user with the ability to search for specific properties.
 
-FR20) The system shall provide users with the ability to read and view property information stored in the database.
+FR20) Detail Property Information: The system shall provide users with the ability to read and view property information stored in the database.
 
----
-### Major Requirements
-1. If an user wants to access the app from another device, the app shall provide the option to link several devices to 1 account.
-2. In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
-3. After several users have asked the same questions, the app shall implement a FAQ section that provides users with immediate answers.
-4. During peak usage hours, the system shall prioritize the transactions between the clients and hosts as its main functionality.
-5. In case any user requires to use third party apps or software for transactions, the app shall provide integration with several services to assist them.
-6. The system shall provide clients with the ability to observe all financial details dealt within the last month.
-7. The system shall provide hosts with the ability to create, modify and eliminate property details.
-8. The system shall provide users with the ability to make online transactions
-9. The app shall provide clients with the ability to search properties on rent
-10. The system shall integrate data regulations and protection appropiately
-11. In case a set of data is lost from the Database, the system shall use a backup of the latest time it was saved.
-12. In case a host has multiple properties, the app shall provide them with the ability to set them up simultaneously.
----
+FR21) Property Registration: The system shall provide the admin and user with the capability to register properties, ensuring validation with the lessor.
+
+FR22) Property Search: If a user intends to search for an available apartment, the system should offer the user the ability to search and fill in search criteria with a response time within 3 seconds.
+
+FR23) Property Recommendation: After listing properties belonging to a host, the subsystem could display a list of 5 recommended properties for the user, with the recommended options shown at the top.
+
+FR24) Admin Notifications: The admin system shall send notifications in the form of messages, ensuring the messages are relevant and contain necessary information.
+
+FR25) User Search: The admin system shall provide the admin with the ability to search and find all users within a time frame of 2.5 seconds.
+
+FR26) User Management: The system shall provide the admin with the ability to edit each user, including changing their status, and confirm changes with a confirmation message.
+
+FR26) Property Updates: When a host makes changes to their property details, the system shall promptly update the property information within 1 second.
+
+FR28) Adding New Property: After a landlord adds a new property, the system should promptly upgrade the property and add it to the property list.
+
+FR29) Message Management: The system could be able to save messages sent towards the admin system in a designated inbox, ensuring indefinite storage.
+
+FR30) Photo Upload: The register system shall provide users with the ability to add photos to their profiles, allowing them to upload a collection of no more than 10 photos, each photo being a maximum of 500 KB.
+
+FR31) Changes Notifications: When a user changes information related to their property, the admin system shuld receive notifications of the changes in the form of messages, with a notification generated for every change.
+
+FR32) Devices loggin: If an user wants to access the app from another device, the app could provide the option to link several devices to 1 account
+
+FR33) Secion FAQ: After several users have asked the same questions, the app should implement a FAQ section that provides users with immediate answers
+
+FR34) Backup: In case a set of data is lost from the Database, the system should use a backup of the latest time it was saved
+
+FR35) During peak usage hours, the system shall prioritize the transactions between the clients and hosts as its main functionality
+
+FR36) Others integrations: In case any user requires to use third party apps or software for transactions, the app shall provide integration with several services to assist them
+
 
 ### 3.3 Usability requirements
 
