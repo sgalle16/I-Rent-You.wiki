@@ -18,6 +18,8 @@ For a detailed requirement template, please refer to the following link:
 
 [Requirement Template](https://eafit-my.sharepoint.com/:x:/r/personal/aadiazm_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BB9AD35A3-ABEA-414B-A655-15280D4BF08C%7D&file=2.2.%20ST0251-2023-2%20PlantillaRequisitos.xlsx&action=default&mobileredirect=true)
 
+[Specific Requirements](https://github.com/sgalle16/I-Rent-You/wiki/%231-Project-Definition-and-Software-Requirements-Specification#3-specific-requirements)
+
 ### Major Requirements
 1. If an user wants to access the app from another device, the app shall provide the option to link several devices to 1 account.
 2. In case a user has doubts about the state of their current transactions, the app should provide them with the ability to contact technical support.
