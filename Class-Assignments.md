@@ -1,3 +1,6 @@
+# Problem
+In San Juan del Cesar, a small town in La Guajira, Colombia, there are delayed processes, such as leasing and utility payments. These delays are due to low interest and resistance from the community towards the adoption of digital media. Currently, all these procedures are carried out in paper format, which generates uncertainty and a lack of security in transactions. Despite the availability of digital options, many people still distrust their use, making it difficult to modernize these processes in the village.​
+
 # Product Vision
 
 "IRentYou" transforms property hunting for short-term and long-term leases. It streamlines leasing, eliminating time-consuming visits and unreliable recommendations.
