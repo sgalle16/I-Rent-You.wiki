@@ -11,6 +11,12 @@ Our product envisions a rental revolution via a user-friendly web app, fostering
 
 ![Product-Vision-Board-with-Checklist_page-0001](https://github.com/sgalle16/I-Rent-You/assets/14111169/4d0238f9-74ea-44e9-acb9-5921367c0ae4)
 
+# High level diagram 
+![High-level digram](https://github.com/sgalle16/I-Rent-You/assets/14111169/c15444d8-b2f8-4c4a-9945-ca9e741f40e7)
+
+# Domain Model 
+
+
 # Requirements
 We drew upon the guidelines outlined in the research paper titled "Towards a new template for the specification of requirements in semi-structured natural language" (available at: [Source](https://www.researchgate.net/publication/339396006_Towards_a_new_template_for_the_specification_of_requirements_in_semi-structured_natural_language)) to shape the formulation of some our project's requirements.
 
