@@ -15,6 +15,7 @@ Our product envisions a rental revolution via a user-friendly web app, fostering
 ![High-level digram](https://github.com/sgalle16/I-Rent-You/assets/14111169/c15444d8-b2f8-4c4a-9945-ca9e741f40e7)
 
 # Domain Model 
+![Domain_Model_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/b12378b6-b67b-4b09-801b-618bacbc04b3)
 
 
 # Requirements
