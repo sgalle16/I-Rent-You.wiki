@@ -9,13 +9,15 @@
 ![Data_Model_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/6ce64d60-1203-4631-87d7-5e7217e0c687)
 
 ## 2. Mockups 
-![20230907_104209](https://github.com/sgalle16/I-Rent-You/assets/66366717/22cb9234-789d-4c92-95bf-77b7ec890eaa)
-![20230907_104152](https://github.com/sgalle16/I-Rent-You/assets/66366717/6cb239af-7e01-445d-98a5-3fe088b84310)
-![20230907_104121](https://github.com/sgalle16/I-Rent-You/assets/66366717/53ae3b01-aef0-470a-a944-82b859628412)
-![20230907_103626](https://github.com/sgalle16/I-Rent-You/assets/66366717/e01f864c-0457-483f-9018-139924db0975)
-![20230907_103552](https://github.com/sgalle16/I-Rent-You/assets/66366717/ca7a04af-46ba-4a7b-b52a-fa7cd48dc6e8)
-![20230907_103503](https://github.com/sgalle16/I-Rent-You/assets/66366717/4b228b8f-6fc9-47d7-9bfb-e5df5daaf135)
-![20230907_103446](https://github.com/sgalle16/I-Rent-You/assets/66366717/2de2a5d7-9c75-4567-aa8a-a491c248c7d7)
+![20230907_103446](https://github.com/sgalle16/I-Rent-You/assets/66366717/6571f82f-7e1b-4002-ab4b-5eb6e2245706)
+![20230907_103503](https://github.com/sgalle16/I-Rent-You/assets/66366717/f0d90819-7e42-414e-b4df-840eff81ab5b)
+![20230907_103552](https://github.com/sgalle16/I-Rent-You/assets/66366717/9020c54a-867a-453f-8e39-d465634bb57b)
+![20230907_103626](https://github.com/sgalle16/I-Rent-You/assets/66366717/ae7f5c42-f83e-4b9a-b9f9-0d553a919bd5)
+![20230907_104121](https://github.com/sgalle16/I-Rent-You/assets/66366717/3e84edc5-ebb9-4127-96df-5683d0c12c0e)
+![20230907_104152](https://github.com/sgalle16/I-Rent-You/assets/66366717/fa4be912-27c9-43ed-82a2-a02778265e41)
+![20230907_104209](https://github.com/sgalle16/I-Rent-You/assets/66366717/8ae5cb02-095e-4157-b1b0-8c6dd5a1b76a)
+![20230907_104738](https://github.com/sgalle16/I-Rent-You/assets/66366717/ec2e8ef8-77c5-4f7f-9a2f-e7aa4a7fbf7a)
+
 
 
 ## 3. Repository 
