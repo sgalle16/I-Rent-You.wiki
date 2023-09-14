@@ -6,7 +6,7 @@
 ![Component_Diagram_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/67003f10-e6e1-477f-9c79-df442adf6c6d)
 
 ### 1.3. Data Model   
-![Data_Model_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/6ce64d60-1203-4631-87d7-5e7217e0c687)
+![Data_Model_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/500aa071-2dd2-4f30-aee7-44ab53cb966d)
 
 ## 2. Mockups 
 ![20230907_103446](https://github.com/sgalle16/I-Rent-You/assets/66366717/6571f82f-7e1b-4002-ab4b-5eb6e2245706)
@@ -21,6 +21,6 @@
 
 
 ## 3. Repository 
-https://github.com/sgalle16/I-Rent-You
+https://github.com/sgalle16/I-Rent-You#readme
 
 ## 4. Video 
