@@ -53,4 +53,6 @@ La separación de roles de usuario nos permite un mejor control y gestión de la
 https://github.com/sgalle16/I-Rent-You#readme
 
 ## 4. Video 
-https://www.youtube.com/watch?v=t0uihD44eg4
+[Video - Entrega 2](https://eafit-my.sharepoint.com/:v:/g/personal/sgalle16_eafit_edu_co/EdqQhImjdVlAtAo7KV5P9rkBdGIfL2NAZ4gE2kb4QpCLsA)
+
+[Avance (preliminar) - Entrega 2](https://www.youtube.com/watch?v=t0uihD44eg4)
