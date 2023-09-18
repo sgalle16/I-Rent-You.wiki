@@ -1,4 +1,4 @@
-## 1. Architecture & Data
+# 1. Architecture & Data
 ### 1.1. Deployment Diagram  
 Nuestra aplicación estará compuesta por tres capas principales: el cliente, el servidor y la base de datos. Esta arquitectura estará principalmente desarrollada en Django. En esta fase inicial, el servidor web estará integrado tanto con la base de datos como con el servidor web.
 
@@ -53,6 +53,7 @@ La separación de roles de usuario nos permite un mejor control y gestión de la
 https://github.com/sgalle16/I-Rent-You#readme
 
 ## 4. Video 
-[Video - Entrega 2](https://eafit-my.sharepoint.com/:v:/g/personal/sgalle16_eafit_edu_co/EdqQhImjdVlAtAo7KV5P9rkBdGIfL2NAZ4gE2kb4QpCLsA)
+## [Video - Entrega 2](https://eafit-my.sharepoint.com/:v:/g/personal/sgalle16_eafit_edu_co/EdqQhImjdVlAtAo7KV5P9rkBdGIfL2NAZ4gE2kb4QpCLsA)
+
 
 [Avance (preliminar) - Entrega 2](https://www.youtube.com/watch?v=t0uihD44eg4)
