@@ -28,5 +28,5 @@ In the repository, you'll find the following information:
 
 ## 6. Sprint Review
 
-
+[Sprint 3](https://github.com/sgalle16/I-Rent-You/wiki/Retrospective#sprint-3)
 
