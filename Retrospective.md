@@ -1,3 +1,8 @@
+# Sprint 1
+
+# Sprint 2
+
+# Sprint 3
 Seguir haciendo (mejores prácticas):
 
 1. Continuar con la implementación de buenas prácticas de desarrollo que han sido efectivas hasta ahora para mantener un código limpio y ordenado.
@@ -22,4 +27,7 @@ Dejar de hacer (problemas de proceso y cuellos de botella):
 2. Evitar la duplicación de esfuerzos y código. Asegurarse de no reinventar la rueda y aprovechar las soluciones ya implementadas en funciones anteriores.
 3. Dejar de posponer la implementación de mejoras críticas o características esenciales. Enfocarse en completar estas tareas antes de abordar nuevas funcionalidades.
 4. Evitar el desarrollo excesivo de características no esenciales que puedan complicar la aplicación. Mantén el enfoque en las características clave que los usuarios necesitan.
+
+
+# Sprint 4
 
