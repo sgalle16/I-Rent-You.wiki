@@ -75,7 +75,7 @@ In the repository, you'll find the following information:
 **README File:** This file contains crucial information for setting up and running the program. 
 
 ## 4. Video 
-
+[Link](https://youtu.be/ZskOMBb6nLk)
 
 ## 5. Project Management
 ### 5.1. Backlog
