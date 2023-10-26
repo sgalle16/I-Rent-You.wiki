@@ -14,3 +14,4 @@ This format encourages open communication, tracks progress, identifies challenge
 
 
 
+![image](https://github.com/sgalle16/I-Rent-You/assets/71421474/626ec655-630d-4169-a2a7-5f52891d5790)
