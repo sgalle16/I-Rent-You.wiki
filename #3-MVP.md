@@ -1,38 +1,39 @@
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram  
-Nuestra aplicación estará compuesta por tres capas principales: el cliente, el servidor y la base de datos. Esta arquitectura estará principalmente desarrollada en Django. En esta fase inicial, el servidor web estará integrado tanto con la base de datos como con el servidor web.
+Our application will be composed of three main layers: the client, the server, and the database. This architecture will be primarily developed in Django. In this initial phase, the web server will be integrated with both the database and the web server.
 
 ![Deployment_Diagram_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/f9520414-3b6d-4b6f-a5b5-c1b91c844415)
 
 ### 1.2. Component Diagram
-Tenemos cuatro componentes que son fundamentales para el correcto funcionamiento de nuestra aplicación: Usuarios, Propiedades, Contratos y Pagos, todos respaldados por nuestra base de datos central.
+We have four components that are fundamental for the correct functioning of our application: Users, Properties, Contracts and Payments, all supported by our central database.
 
-Dependiendo del rol asignado a cada usuario, tendrán acceso a distintos módulos y vistas dentro de la aplicación. 
-Para los Tenants (Inquilinos), se centra en la exploración de las disponibilidades de propiedades y navegación a través de las mismas, la generación de solicitudes y contratos para asociar y arrendar propiedades, y un sistema de rentas, como la gestión de pagos una vez que tengan una propiedad asociada y un contrato aprobado.
+Depending on the role assigned to each user, they will have access to different modules and views within the application. 
+For Tenants, it focuses on the exploration of property availabilities and navigation through them, the generation of applications and contracts to associate and lease properties, and a rental system, such as the management of payments once they have an associated property and an approved contract.
 
-Por otro lado, los Lessors (Arrendadores) tendrán acceso a módulos y vistas relacionadas con la gestión de propiedades, donde podrán crear y administrar todos los aspectos administrativos de las propiedades que posean. Además, en este rol, también tendrán acceso al sistema de rentas, donde podrán consultar informes y rastrear los pagos realizados por sus respectivas propiedades.
+On the other hand, Lessors will have access to modules and views related to property management, where they will be able to create and manage all administrative aspects of the properties they own. In addition, in this role, they will also have access to the rental system, where they will be able to consult reports and track payments made for their respective properties.
 
-Toda la información, independientemente del rol del usuario, se gestionará de manera centralizada a través de nuestra base de datos, garantizando la integridad y coherencia de los datos en toda la aplicación.
+All information, regardless of the user's role, will be centrally managed through our database, ensuring data integrity and consistency throughout the application.
 
 ![Component_Diagram_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/36bfd8d5-49cc-44c8-8109-d4f4b9a50c6d)
 
 
 ### 1.3. Data Model   
-El modelo de datos de nuestra aplicación se compone de cuatro entidades principales, las cuales desempeñarán un papel fundamental en la gestión de arrendamientos, pagos, vistas y la administración general de propiedades.
+The data model of our application is composed of four main entities, which will play a fundamental role in the management of leases, payments, views and general property management.
 
-Para lograr un manejo eficiente de los datos y establecer relaciones adecuadas entre las diversas partes de nuestro proyecto, hemos optado por separar los dos roles principales de nuestros usuarios.
+In order to achieve efficient data management and establish proper relationships between the various parts of our project, we have chosen to separate the two main roles of our users.
 
-En este enfoque, las cuatro entidades principales son:
+In this approach, the four main entities are:
 
-**Propiedades:** Esta entidad almacena información detallada sobre las propiedades disponibles para arrendamiento, como ubicación, características, disponibilidad y estado general. Cada propiedad está asociada a un Lessor (Arrendador) y puede estar vinculada a uno o varios Contratos.
+**Properties:** This entity stores detailed information about the properties available for lease, such as location, characteristics, availability and general status. Each property is associated to a Lessor and can be linked to one or more Contracts.
 
-**Contratos:** Aquí se registran todos los detalles de los contratos de arrendamiento, incluyendo fechas de inicio y finalización, términos y condiciones, así como información relevante sobre los Tenants (Inquilinos) involucrados. Cada contrato está relacionado con una propiedad y puede generar pagos asociados.
+**Contracts:** All details of the leases are recorded here, including start and end dates, terms and conditions, as well as relevant information about the Tenants involved. Each contract is related to a property and may generate associated payments.
 
-**Pagos:** La entidad de Pagos registra todas las transacciones financieras relacionadas con los contratos de arrendamiento. Esto incluye los montos, fechas de vencimiento y estado de pago. Cada pago está vinculado a un contrato específico y se asocia con el usuario (Tenant) que lo realiza.
+**Payments:** The Payments entity records all financial transactions related to lease contracts. This includes amounts, due dates and payment status. Each payment is linked to a specific contract and is associated with the user (Tenant) making the payment.
 
-**Usuarios:** Aquí gestionamos los perfiles de los usuarios, almacenando sus datos personales, roles (Tenant o Lessor), credenciales de acceso y otra información relevante. Esta entidad se utiliza para controlar el acceso a diferentes módulos y vistas de la aplicación, asegurando que cada usuario interactúe con la funcionalidad correspondiente a su rol.
 
-La separación de roles de usuario nos permite un mejor control y gestión de las relaciones entre estas entidades, garantizando la integridad y coherencia de los datos en nuestra aplicación. Cada entidad desempeña un papel específico en la gestión de arrendamientos y pagos, lo que facilita la navegación y la administración tanto para los Tenants como para los Lessors.  
+**Users:** Here we manage user profiles, storing their personal data, roles (Tenant or Lessor), access credentials and other relevant information. This entity is used to control access to different modules and views of the application, ensuring that each user interacts with the functionality corresponding to their role.
+
+The separation of user roles allows us to better control and manage the relationships between these entities, ensuring the integrity and consistency of the data in our application. Each entity has a specific role in the management of leases and payments, making navigation and administration easier for both Tenants and Lessors.  
 
 ![Data_Model_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/79554724-c611-4363-a801-6dda7deee996)
 
@@ -47,6 +48,17 @@ Our corporate image is integral to the identity of our project. It includes:
 
 ![logo_color](https://github.com/sgalle16/I-Rent-You/assets/14111169/3ddabd33-bc80-4096-84d1-0918392d4e7a)
 
+### Slogan
+**"Tu hogar, tu elección. I Rent You."**
+
+### Color palette
+![color_palette_iry](https://github.com/sgalle16/I-Rent-You/assets/14111169/fa0fb0bc-1579-48e9-b1ee-4507b787e1eb)
+
+### Screenshots
+![1](https://github.com/sgalle16/I-Rent-You/assets/14111169/f7130003-cc4f-47da-a04d-5a053f60bf7d)
+![2](https://github.com/sgalle16/I-Rent-You/assets/14111169/57214f4e-aff0-4ac5-bc55-95b01ecb5631)
+![3](https://github.com/sgalle16/I-Rent-You/assets/14111169/bb6205dd-87f9-4801-9a24-71fb350fa9fe)
+![4](https://github.com/sgalle16/I-Rent-You/assets/14111169/60e0f410-7d22-420b-89cb-08e024aa95ea)
 
 
 ## 3. Repository 
@@ -81,5 +93,4 @@ Our weekly meetings play a crucial role in keeping our project on track and ensu
 You can access detailed meeting records in the [GitHub Weekly Meetings](https://github.com/sgalle16/I-Rent-You/wiki/Weekly#work-weeks) section.
 
 ### 5.3. Retrospective
-For a more detailed review of Sprint 3 Review, please visit the [Sprint 3 Retrospective](https://github.com/sgalle16/I-Rent-You/wiki/Retrospective#sprint-3) page
-
+For a more detailed review of Sprint 3 Review, please visit the [Sprint 3 Retrospective](https://github.com/sgalle16/I-Rent-You/wiki/Retrospective#sprint-3) page.
