@@ -11,7 +11,8 @@ This format encourages open communication, tracks progress, identifies challenge
 - **What should we continue doing?** (Best practices)
 - **What should we start doing?** (Process improvements)
 - **What should we stop doing?** (Process problems and bottlenecks)
+  
 
-
+Work Week 
 
 ![image](https://github.com/sgalle16/I-Rent-You/assets/71421474/626ec655-630d-4169-a2a7-5f52891d5790)
