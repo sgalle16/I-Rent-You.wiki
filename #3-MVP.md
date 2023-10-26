@@ -60,6 +60,7 @@ Our corporate image is integral to the identity of our project. It includes:
 ![3](https://github.com/sgalle16/I-Rent-You/assets/14111169/bb6205dd-87f9-4801-9a24-71fb350fa9fe)
 ![4](https://github.com/sgalle16/I-Rent-You/assets/14111169/60e0f410-7d22-420b-89cb-08e024aa95ea)
 ![5](https://github.com/sgalle16/I-Rent-You/assets/14111169/c6eb2601-4eaa-47f0-b74b-674d6b01234a)
+![6](https://github.com/sgalle16/I-Rent-You/assets/14111169/cece91ee-9b35-467f-b170-f2ceb589bf5b)
 
 
 ## 3. Repository 
