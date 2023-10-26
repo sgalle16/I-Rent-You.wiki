@@ -4,6 +4,7 @@ Our application will be composed of three main layers: the client, the server, a
 
 ![Deployment_Diagram_IRY](https://github.com/sgalle16/I-Rent-You/assets/14111169/f9520414-3b6d-4b6f-a5b5-c1b91c844415)
 
+
 ### 1.2. Component Diagram
 We have four components that are fundamental for the correct functioning of our application: Users, Properties, Contracts and Payments, all supported by our central database.
 
@@ -29,7 +30,6 @@ In this approach, the four main entities are:
 **Contracts:** All details of the leases are recorded here, including start and end dates, terms and conditions, as well as relevant information about the Tenants involved. Each contract is related to a property and may generate associated payments.
 
 **Payments:** The Payments entity records all financial transactions related to lease contracts. This includes amounts, due dates and payment status. Each payment is linked to a specific contract and is associated with the user (Tenant) making the payment.
-
 
 **Users:** Here we manage user profiles, storing their personal data, roles (Tenant or Lessor), access credentials and other relevant information. This entity is used to control access to different modules and views of the application, ensuring that each user interacts with the functionality corresponding to their role.
 
@@ -59,6 +59,7 @@ Our corporate image is integral to the identity of our project. It includes:
 ![2](https://github.com/sgalle16/I-Rent-You/assets/14111169/57214f4e-aff0-4ac5-bc55-95b01ecb5631)
 ![3](https://github.com/sgalle16/I-Rent-You/assets/14111169/bb6205dd-87f9-4801-9a24-71fb350fa9fe)
 ![4](https://github.com/sgalle16/I-Rent-You/assets/14111169/60e0f410-7d22-420b-89cb-08e024aa95ea)
+![5](https://github.com/sgalle16/I-Rent-You/assets/14111169/c6eb2601-4eaa-47f0-b74b-674d6b01234a)
 
 
 ## 3. Repository 
