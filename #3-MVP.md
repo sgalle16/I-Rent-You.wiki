@@ -38,7 +38,7 @@ Visit the [GitHub Backlog Project](https://github.com/users/sgalle16/projects/1/
 ### 5.2. Weekly Meetings
 Our weekly meetings play a crucial role in keeping our project on track and ensuring effective communication.
 
-You can access detailed meeting records in the [GitHub Weekly Meetings](https://github.com/sgalle16/I-Rent-You/wiki/Weekly) section.
+You can access detailed meeting records in the [GitHub Weekly Meetings](https://github.com/sgalle16/I-Rent-You/wiki/Weekly#work-weeks) section.
 
 ### 5.3. Retrospective
 For a more detailed review of Sprint 3 Review, please visit the [Sprint 3 Retrospective](https://github.com/sgalle16/I-Rent-You/wiki/Retrospective#sprint-3) page
